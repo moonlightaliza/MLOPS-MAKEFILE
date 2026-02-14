@@ -1,0 +1,29 @@
+# Generated data
+data/
+data/raw/
+data/processed/
+
+# Generated features
+features/
+*.csv
+
+# Trained models
+models/
+*.joblib
+*.pkl
+
+# Results
+results/
+*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# Logs
+logs/
